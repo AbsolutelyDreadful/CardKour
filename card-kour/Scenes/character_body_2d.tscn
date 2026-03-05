@@ -1,10 +1,13 @@
-[gd_scene load_steps=3 format=3 uid="uid://wsdterv2okw2"]
+[gd_scene load_steps=4 format=3 uid="uid://wsdterv2okw2"]
+
+[ext_resource type="Script" uid="uid://b4gqpbonc14es" path="res://Scripts/CharacterBody2d.cs" id="1_ymxaj"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_aftqw"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_ymxaj"]
 
 [node name="CharacterBody2D" type="CharacterBody2D"]
+script = ExtResource("1_ymxaj")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
 position = Vector2(0, -16)
